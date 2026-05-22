@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#004AAD">
+
+    <LinearLayout
+        android:id="@+id/mensagemContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#004AAD"
+        android:paddingTop="25dp"
+        android:paddingBottom="15dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/mensagemTexto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CIRCULAR: NOME DO ÔNIBUS"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:fontFamily="@font/sam_font2" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ativar notificações"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:fontFamily="@font/sam_font2" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/checkBoxNotification"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:checked="false"
+                app:thumbTint="@android:color/white"
+                app:trackTint="#99FFFFFF"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="2dp"
+        android:background="#004AAD">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCentralizarCircular"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="CENTRALIZAR"
+            android:textSize="10sp"
+            android:textColor="@android:color/white"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:backgroundTint="#004AAD"
+            app:cornerRadius="0dp"
+            app:strokeWidth="0dp"
+            android:textStyle="bold"
+            android:fontFamily="@font/sam_font2" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="30dp"
+            android:background="@android:color/white"
+            android:alpha="0.4" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVoltar"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="VOLTAR"
+            android:textSize="10sp"
+            android:textColor="@android:color/white"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:backgroundTint="#004AAD"
+            app:cornerRadius="0dp"
+            app:strokeWidth="0dp"
+            android:textStyle="bold"
+            android:fontFamily="@font/sam_font2" />
+
+        <View
+            android:layout_width="1dp"
+            android:layout_height="30dp"
+            android:background="@android:color/white"
+            android:alpha="0.4" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTravarPosicao"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:text="TRAVAR"
+            android:textSize="10sp"
+            android:textColor="@android:color/white"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:backgroundTint="#004AAD"
+            app:cornerRadius="0dp"
+            app:strokeWidth="0dp"
+            android:textStyle="bold"
+            android:fontFamily="@font/sam_font2" />
+    </LinearLayout>
+</LinearLayout>

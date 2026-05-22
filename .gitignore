@@ -1,0 +1,32 @@
+# Gerado pelo IDE
+*.iml
+.gradle
+.DS_Store
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+
+# Build
+/build
+/captures
+.externalNativeBuild
+.cxx
+**/build/
+
+# Configs locais e sensíveis
+local.properties
+google-services.json
+
+# Keystore (nunca versionar!)
+*.jks
+*.keystore
+
+# Logs do Kotlin
+.kotlin/
+
+# Arquivos de ambiente
+*.env
+.env.local
